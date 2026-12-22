@@ -1,4 +1,4 @@
-# Sonora Studio
+# Music Creator
 
 A web-based music workstation in the style of classic DAWs (step sequencer + piano roll + mixer + playlist).
 Sound is synthesized in the browser with the Web Audio API (no samples). The UI is written in React and built with Vite.
@@ -27,12 +27,12 @@ npm run preview    # preview the build
 | **Mixer** | faders, pan, reverb and delay sends, VU meters, master with limiter |
 | **Playlist** | arrange patterns into a song bar by bar, PATTERN / SONG modes |
 | **Generator** | the *Generuj* (Generate) button creates a pattern in the selected scale |
-| **Export** | WAV (offline render via `OfflineAudioContext`) and the project as `.sonora.json` |
+| **Export** | WAV (offline render via `OfflineAudioContext`) and the project as `.music-creator.json` |
 
 The project is continuously saved to `localStorage`, so you won't lose your work when you close the window.
 If saving fails (storage full, private browsing), the app warns you.
 
-An imported `.sonora.json` is fully validated (types, ranges, max. 64 channels,
+An imported `.music-creator.json` is fully validated (types, ranges, max. 64 channels,
 128 patterns, 256 bars, files up to 5 MB), so a corrupted or malicious file
 can neither crash the app nor run its own code.
 

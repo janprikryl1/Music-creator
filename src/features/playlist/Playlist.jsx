@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — playlist (skládání patternů do skladby)
+   MUSIC CREATOR — playlist (skládání patternů do skladby)
    ============================================================ */
 import store from '../../core/store.js';
 import T from '../../core/transport.js';

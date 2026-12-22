@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — mixpult
+   MUSIC CREATOR — mixpult
    VU metry se kreslí přímo do DOM v rAF smyčce (60×/s),
    bez průchodu Reactím stavem.
    ============================================================ */

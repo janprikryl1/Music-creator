@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — Channel rack (step sequencer)
+   MUSIC CREATOR — Channel rack (step sequencer)
    ============================================================ */
 import { memo } from 'react';
 import engine from '../../core/engine.js';

@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — offline render do WAV
+   MUSIC CREATOR — offline render do WAV
    Stejný engine, jen OfflineAudioContext: celá skladba se
    naplánuje dopředu a vyrenderuje rychleji než v reálném čase.
    ============================================================ */
@@ -81,7 +81,7 @@ export async function renderAudio(prj, mode, loops) {
 
 export async function exportWav(prj, mode, loops) {
   const res = await renderAudio(prj, mode, loops);
-  const base = cleanName(prj.name, 'sonora');
+  const base = cleanName(prj.name, 'music-creator');
   const suffix = mode === 'song' ? '' : ' - ' + cleanName(pattern(prj).name, 'pattern');
   download(encodeWav(res.buffer), base + suffix + '.wav');
   return res;

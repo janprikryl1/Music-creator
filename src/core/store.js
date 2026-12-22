@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — store projektu
+   MUSIC CREATOR — store projektu
    Jediné místo, kde se projekt mění. Každá změna jde přes
    update(): mutace -> synchronizace audio grafu -> autosave
    -> notifikace všech odběratelů (React komponent).
@@ -8,7 +8,9 @@
 import engine from './engine.js';
 import * as P from './project.js';
 
-const STORE_KEY = 'sonora.project.v1';
+const STORE_KEY = 'music-creator.project.v1';
+/** klíč z doby, kdy se aplikace jmenovala Sonora Studio; jen pro načtení starších projektů */
+const LEGACY_STORE_KEY = 'sonora.project.v1';
 const listeners = new Set();
 let project = null;
 let version = 0;
@@ -51,7 +53,7 @@ function save() {
 
 function load() {
   try {
-    const raw = localStorage.getItem(STORE_KEY);
+    const raw = localStorage.getItem(STORE_KEY) ?? localStorage.getItem(LEGACY_STORE_KEY);
     if (raw) project = P.sanitize(JSON.parse(raw));
   } catch (e) {
     console.warn('autosave se nepovedlo načíst', e);

@@ -1,5 +1,5 @@
 /* ============================================================
- SONORA STUDIO — datový model projektu
+ MUSIC CREATOR — datový model projektu
  ============================================================ */
 import E from './engine.js';
 

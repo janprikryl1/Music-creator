@@ -1,5 +1,5 @@
 /* ============================================================
- SONORA STUDIO — audio engine
+ MUSIC CREATOR — audio engine
  Syntéza nástrojů, mixážní graf, efekty.
  Všechny funkce jsou "context-agnostic": stejný kód obslouží
  živý AudioContext i OfflineAudioContext (render do WAV).

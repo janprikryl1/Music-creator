@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — Piano roll (canvas)
+   MUSIC CREATOR — Piano roll (canvas)
    Toolbar je React, mřížka a noty se kreslí imperativně do
    canvasu (překreslení při změně projektu, kroku nebo velikosti).
    ============================================================ */

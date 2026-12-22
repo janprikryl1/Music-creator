@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — transport a plánovač kroků
+   MUSIC CREATOR — transport a plánovač kroků
    Lookahead scheduler: v intervalu 25 ms naplánuje vše,
    co má zaznít v příštích 120 ms, přesně na audio hodinách.
    O UI nic neví — změny stavu oznamuje přes subscribe().

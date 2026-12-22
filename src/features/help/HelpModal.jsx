@@ -11,7 +11,7 @@ export default function HelpModal({ open, onClose }) {
           <li><b>Mixpult</b> — hlasitost, panorama a sendy do reverbu a delaye.</li>
           <li><b>Playlist</b> — skládání patternů do skladby. Přehrává se v režimu <b>SONG</b>.</li>
           <li><b>Export WAV</b> — vyrenderuje aktuální pattern (4× za sebou) nebo celou skladbu v režimu SONG.</li>
-          <li>Projekt se průběžně ukládá do prohlížeče, <b>Uložit</b> stáhne soubor <code>.sonora.json</code>.</li>
+          <li>Projekt se průběžně ukládá do prohlížeče, <b>Uložit</b> stáhne soubor <code>.music-creator.json</code>.</li>
         </ul>
         <button className="btn" onClick={onClose}>Zavřít</button>
       </div>

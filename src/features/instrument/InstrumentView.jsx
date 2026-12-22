@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — nastavení nástroje vybraného kanálu
+   MUSIC CREATOR — nastavení nástroje vybraného kanálu
    ============================================================ */
 import engine from '../../core/engine.js';
 import store from '../../core/store.js';

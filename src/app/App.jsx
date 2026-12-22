@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — kompozice aplikace
+   MUSIC CREATOR — kompozice aplikace
    App jen skládá funkční celky (features) dohromady;
    žádná z nich neví o ostatních, komunikují přes store.
    ============================================================ */
@@ -42,7 +42,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <span className="logo" />
-          <span className="brand-txt">SONORA<small>studio</small></span>
+          <span className="brand-txt">MUSIC<small>creator</small></span>
         </div>
         <TransportControls />
         <TempoControls />

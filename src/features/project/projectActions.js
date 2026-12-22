@@ -17,7 +17,7 @@ export function loadProject(next, msg) {
 
 export function saveToFile() {
   const blob = new Blob([store.toJSON()], { type: 'application/json' });
-  download(blob, (store.project.name || 'projekt').replace(/[^\w\-. ]+/g, '_') + '.sonora.json');
+  download(blob, (store.project.name || 'projekt').replace(/[^\w\-. ]+/g, '_') + '.music-creator.json');
   store.save();
 }
 
@@ -26,7 +26,7 @@ export function saveToBrowser() {
   else toast('Uložení do prohlížeče selhalo — použij Uložit (soubor)', 'err');
 }
 
-/** načte .sonora.json z <input type=file>; obsah je nedůvěryhodný -> sanitize */
+/** načte .music-creator.json z <input type=file>; obsah je nedůvěryhodný -> sanitize */
 export function openFile(file) {
   if (!file) return;
   if (file.size > P.LIMITS.fileBytes) {

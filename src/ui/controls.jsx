@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — ovládací prvky (knob, fader, slider, select)
+   MUSIC CREATOR — ovládací prvky (knob, fader, slider, select)
    Všechny jsou řízené (controlled): hodnotu dostanou zvenku
    a změnu hlásí přes onChange.
    ============================================================ */

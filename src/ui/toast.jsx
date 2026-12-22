@@ -1,5 +1,5 @@
 /* ============================================================
-   SONORA STUDIO — krátká oznámení
+   MUSIC CREATOR — krátká oznámení
    toast() se dá volat odkudkoli (i mimo komponenty),
    <Toasts/> je vykreslí.
    ============================================================ */
